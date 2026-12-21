@@ -1,8 +1,8 @@
 {
   "version": 1,
   "lastSuccess": {
-    "runId": "b686c3de-a729-4ee8-9f7f-c2fd65045082",
-    "publishedAt": "2026-11-27T08:58:43.876Z",
+    "runId": "c046e21e-4240-4daf-a271-74135d49c4c4",
+    "publishedAt": "2026-12-21T06:47:57.053Z",
     "publicationFingerprint": "b0c96c3a49836ae1b6d462407dee285b2fa636b8613ceedf66ab1f6b2a8addc6",
     "entries": [
       {
@@ -39,7 +39,7 @@
       }
     ],
     "redirects": [],
-    "artifactFingerprint": "3daa749b4337b519ecd2bc90959c294c82e0b5a000efa36aaa636be8fe2e4186",
+    "artifactFingerprint": "d5887f0944e99f90bcffd9ffb644b228fb3e4f4132ec55e738050cd556332a91",
     "provider": "cloudflare-workers"
   }
 }
