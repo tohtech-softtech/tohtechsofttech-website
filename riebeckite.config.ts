@@ -1,16 +1,13 @@
-import { softtechTheme } from "./themes/softtech/index";
 import { defineConfig } from "@riebeckite/core";
-import { obsidianMarkdown } from "@riebeckite/plugin-obsidian-markdown";
-import { seo } from "@riebeckite/plugin-seo";
-import { mdx } from "@riebeckite/plugin-mdx";
-import { properties } from "@riebeckite/plugin-properties";
 import { breadcrumbs } from "@riebeckite/plugin-breadcrumbs";
-import { navigation } from "@riebeckite/plugin-navigation";
-import { responsiveImage } from "@riebeckite/plugin-responsive-image";
-import { lightbox } from "@riebeckite/plugin-lightbox";
-import { taxonomy } from "@riebeckite/plugin-taxonomy";
 import { hoverPreview } from "@riebeckite/plugin-hover-preview";
+import { lightbox } from "@riebeckite/plugin-lightbox";
+import { mdx } from "@riebeckite/plugin-mdx";
+import { navigation } from "@riebeckite/plugin-navigation";
+import { obsidianMarkdown } from "@riebeckite/plugin-obsidian-markdown";
 import { richEmbed } from "@riebeckite/plugin-rich-embed";
+import { seo } from "@riebeckite/plugin-seo";
+import { softtechTheme } from "./themes/softtech/index";
 
 export default defineConfig({
   site: {
@@ -28,18 +25,6 @@ export default defineConfig({
     obsidianMarkdown(),
     seo({ sitemap: true, robots: true }),
     mdx({ trusted: true }),
-    properties({
-      include: ["created", "modified", "tags", "status"],
-      fields: {
-        created: { type: "date", format: "yyyy-MM-dd" },
-        modified: { type: "date", format: "yyyy-MM-dd" },
-        tags: { type: "tags", variant: "chips" },
-        status: {
-          type: "badge",
-          variants: { active: "success", draft: "warning", archived: "danger" },
-        },
-      },
-    }),
     breadcrumbs(),
     navigation({
       items: [
@@ -49,14 +34,7 @@ export default defineConfig({
         { label: "部員", href: "/members" },
       ],
     }),
-    responsiveImage({
-      lazy: true,
-      decoding: true,
-      sizes: "100vw",
-      widths: [640, 1280, 1920],
-    }),
     lightbox({ selectorClass: "rr-lightbox-trigger" }),
-    taxonomy({ tags: true, folders: true, related: true }),
     hoverPreview({ delay: 120, excerptLength: 160, selector: 'a[href^="/"]' }),
     richEmbed({ providers: ["youtube"] }),
   ],
