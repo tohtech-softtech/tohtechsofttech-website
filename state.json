@@ -1,25 +1,25 @@
 {
   "version": 1,
   "lastSuccess": {
-    "runId": "862d1f15-1831-4bca-8205-9c0ee42e58bf",
-    "publishedAt": "2026-12-22T13:41:46.718Z",
-    "publicationFingerprint": "b0c96c3a49836ae1b6d462407dee285b2fa636b8613ceedf66ab1f6b2a8addc6",
+    "runId": "d08141fc-fb45-4427-97e1-a2fab26fefb7",
+    "publishedAt": "2026-12-22T13:51:52.370Z",
+    "publicationFingerprint": "47c07792998b11c79764eb41465d3f5f2fbcc1a908bb5fb117dde6cfb09bdb31",
     "entries": [
       {
         "slug": "activities",
         "permalink": "/activities",
         "title": "活動の様子",
         "visibility": "public",
-        "fingerprint": "f7f7c0c90ac62e76e92299324b0be61b371dd0d52084d848c6f7da71b70a895c",
-        "contentFingerprint": "8c92040446dccfcdf36b3493d7f5bd9779a50ae13fcbd034988ff9da24ecdf0f"
+        "fingerprint": "918d6d85feb2e68e3dc0629e0159500075f3d9dc551ca96b69f8e5dbd52013e0",
+        "contentFingerprint": "5b87a318ee94b746c30dad3b034d3dedf5a194123bb064e6e078d2e232ad706b"
       },
       {
         "slug": "index",
         "permalink": "/",
         "title": "index",
         "visibility": "public",
-        "fingerprint": "19cdc7774d36021b6597d2d7c64d95b0a3b208ca84e301a8a0c6a0a00ed28469",
-        "contentFingerprint": "0c20d7cda651d4a99c99ed6893bbb9edfc651dcd0df39592121d4f5e60e5977f"
+        "fingerprint": "57345287b78da4d085e2a033a022687f3ba7672e0a28e45601b3ac9a4ece8c94",
+        "contentFingerprint": "4c94fac84dc0485937192b401ba0bb67a5e1d08ba786bd5c274a72e44b721463"
       },
       {
         "slug": "join",
@@ -39,7 +39,7 @@
       }
     ],
     "redirects": [],
-    "artifactFingerprint": "4183af8ab555bdd99b4d31dd3ee04e2cd821305ceca5821767f081024eb1759e",
+    "artifactFingerprint": "7542b4f7806fe57f5d672f8593ededbb03986739693cea1335628f15c9276753",
     "provider": "cloudflare-workers"
   }
 }
