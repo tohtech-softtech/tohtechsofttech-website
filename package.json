@@ -26,8 +26,8 @@
     "@riebeckite/plugin-taxonomy": "^0.4.2",
     "@riebeckite/spa": "^0.4.2",
     "@riebeckite/ui": "^0.4.2",
-    "hono": "^4.12.25",
-    "honox": "0.1.62"
+    "hono": "^5.0.2",
+    "honox": "0.1.63"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.16",
