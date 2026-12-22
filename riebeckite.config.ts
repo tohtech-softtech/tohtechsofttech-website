@@ -28,7 +28,18 @@ export default defineConfig({
     obsidianMarkdown(),
     seo({ sitemap: true, robots: true }),
     mdx({ trusted: true }),
-    properties({ include: ["created", "modified", "tags", "status"], fields: { created: { type: "date", format: "yyyy-MM-dd" }, modified: { type: "date", format: "yyyy-MM-dd" }, tags: { type: "tags", variant: "chips" }, status: { type: "badge", variants: { active: "success", draft: "warning", archived: "danger" } } } }),
+    properties({
+      include: ["created", "modified", "tags", "status"],
+      fields: {
+        created: { type: "date", format: "yyyy-MM-dd" },
+        modified: { type: "date", format: "yyyy-MM-dd" },
+        tags: { type: "tags", variant: "chips" },
+        status: {
+          type: "badge",
+          variants: { active: "success", draft: "warning", archived: "danger" },
+        },
+      },
+    }),
     breadcrumbs(),
     navigation({
       items: [
@@ -38,7 +49,12 @@ export default defineConfig({
         { label: "部員", href: "/members" },
       ],
     }),
-    responsiveImage({ lazy: true, decoding: true, sizes: "100vw", widths: [640, 1280, 1920] }),
+    responsiveImage({
+      lazy: true,
+      decoding: true,
+      sizes: "100vw",
+      widths: [640, 1280, 1920],
+    }),
     lightbox({ selectorClass: "rr-lightbox-trigger" }),
     taxonomy({ tags: true, folders: true, related: true }),
     hoverPreview({ delay: 120, excerptLength: 160, selector: 'a[href^="/"]' }),
